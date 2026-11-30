@@ -32,7 +32,7 @@
  */
 
 import { CONFIG } from './config.js';
-import { AppError } from './types.ts';
+import { AppError } from './src/types.ts';
 
 // Time and Date Utilities
 export const dateUtils = {
